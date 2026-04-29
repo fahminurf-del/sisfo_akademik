@@ -4,8 +4,6 @@
 	<?php foreach ($mapel as $mtk): ?>
 	 <form method="post" action="<?php echo base_url('administrator/mapel/update_aksi'); ?>">
 	 	<div class="form-group">
-	 		<label>ID Mapel</label>
-	 		<input type="hidden" name="id_mapel" value="<?php echo $mtk->id_mapel ?>"readonly>
 	 		<input type="text" name="kode_mapel" class="form-control" value="<?php echo $mtk->kode_mapel ?>"readonly>
 	 	</div>
 	 	<div class="form-group">
